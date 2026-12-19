@@ -1,6 +1,18 @@
 # Le Comptoir des Artisans
 
-Dépôt des ressources officielles du serveur Minecraft 26.2 et de son espace Discord.
+Dépôt des ressources officielles du serveur Minecraft du Comptoir et de son espace Discord.
+
+## Le Veilleur · Minecraft 26.3 · 19 décembre 2026
+
+[Le_Comptoir_v21_Veilleur_26.3.zip](Le_Comptoir_v21_Veilleur_26.3.zip) corrige la lecture des métadonnées du pack v20 en supprimant le champ obsolète `supported_formats` de `pack.mcmeta`. La plage déclarée reste comprise entre 88 et 99. Les 1 046 autres entrées du ZIP sont inchangées, y compris le skin du gardien, les badges et les traductions.
+
+Le client Minecraft 26.3 a chargé cette version comme pack local, puis comme pack envoyé par un serveur de test. La version v20 reste disponible pour un retour arrière.
+
+- Taille de 7 675 459 octets
+- SHA-1 `9affca759b14bde124b897d0ec99197abc2d2d99`
+- SHA-256 `d7def452d5755613aaafa7ad0c15d3a4b8d2aa63ad159d502f5ae91df01db74c`
+
+[Version précédente](Le_Comptoir_v20_Veilleur_26.3.zip)
 
 ## Traduction OPAC 0.33.0 — 14 novembre 2026
 
